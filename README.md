@@ -85,9 +85,7 @@ La aplicación estará disponible en: `http://localhost:8080`
 
 ## Swagger / Documentación interactiva
 http://localhost:8080/swagger-ui/index.html
-Desde Swagger puedes probar todos los endpoints sin necesidad de curl o Postman.
-
----
+Desde Swagger pueden probar todos los endpoints sin necesidad de curl y tampoco tendria la necesidad de usar Postman.
 
 ## Ejemplos de uso (API)
 
