@@ -32,6 +32,7 @@ public class RentalEntity {
 
     private Boolean fined;
 
+
     @ManyToOne
     @JoinColumn(name = "bike_code")
     private BikeEntity bike;
